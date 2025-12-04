@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.13.35913.81 d17.13
+VisualStudioVersion = 17.13.35913.81
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AreaOfCircle", "AreaOfCircle\AreaOfCircle.csproj", "{11A2370C-47D1-4F1E-9C66-725AA20ECCEF}"
 EndProject
@@ -12,6 +12,10 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MedicalBot", "MedicalBot\MedicalBot.csproj", "{30EEA123-233D-42B4-83C5-2470617F00E8}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TypeConversion", "TypeConversion\TypeConversion.csproj", "{647B9244-A51F-4B64-9083-C8C1518C8CC7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarRentalSystem", "CarRentalSystem\CarRentalSystem.csproj", "{D6D32AD9-9BFA-4D4B-B012-45BD68D854F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LargestNumberFinder", "LargestNumberFinder\LargestNumberFinder.csproj", "{F3F8863C-DA44-4059-A166-9919EE3D2B41}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -39,6 +43,14 @@ Global
 		{647B9244-A51F-4B64-9083-C8C1518C8CC7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{647B9244-A51F-4B64-9083-C8C1518C8CC7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{647B9244-A51F-4B64-9083-C8C1518C8CC7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6D32AD9-9BFA-4D4B-B012-45BD68D854F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6D32AD9-9BFA-4D4B-B012-45BD68D854F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6D32AD9-9BFA-4D4B-B012-45BD68D854F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6D32AD9-9BFA-4D4B-B012-45BD68D854F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3F8863C-DA44-4059-A166-9919EE3D2B41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3F8863C-DA44-4059-A166-9919EE3D2B41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3F8863C-DA44-4059-A166-9919EE3D2B41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3F8863C-DA44-4059-A166-9919EE3D2B41}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
